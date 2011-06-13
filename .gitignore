@@ -7,3 +7,4 @@ lib-cov
 *.out
 *.pid
 node_modules
+config.bat
